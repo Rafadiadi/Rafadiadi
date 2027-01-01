@@ -1,6 +1,9 @@
-# Muhammad Rafadi Kurniawan
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="img/header-still.webp">
+<img src="img/header.webp" width="100%" alt="Rafadi Kurniawan. I build web and desktop apps, and I test them too. On a 3D chess board, White gives up the queen and mates with the rook.">
+</picture>
 
-I build web and desktop apps, and I test them too. I study Information Technology at Telkom University Jakarta (GPA 3.81) and work as a QA intern at Mitratel, where I also built five internal tools.
+I study Information Technology at Telkom University Jakarta (GPA 3.81) and work as a QA intern at Mitratel, where I also built five internal tools.
 
 [Portfolio](https://rafadikurniawan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rafadikurniawan)
 
